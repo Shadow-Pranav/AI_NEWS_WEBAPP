@@ -1,0 +1,89 @@
+/* Custom Streamlit Styling */
+
+/* Main Container */
+.main {
+    padding: 2rem;
+}
+
+/* Article Cards */
+.article-card {
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    background-color: #f8f9fa;
+    border-left: 4px solid #0066cc;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.article-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #1f2937;
+    font-weight: 600;
+}
+
+/* Buttons */
+button {
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #f3f4f6;
+    padding: 1rem;
+}
+
+/* Search Bar */
+.search-input {
+    border-radius: 8px;
+    padding: 0.75rem;
+    border: 2px solid #e5e7eb;
+    font-size: 1rem;
+}
+
+.search-input:focus {
+    border-color: #0066cc;
+    outline: none;
+}
+
+/* Filters */
+.filter-section {
+    background-color: #ffffff;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+/* Status Messages */
+.success-message {
+    background-color: #d1fae5;
+    color: #065f46;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.error-message {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main {
+        padding: 1rem;
+    }
+    
+    .article-card {
+        margin-bottom: 1rem;
+    }
+}
